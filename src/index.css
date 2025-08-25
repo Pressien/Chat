@@ -1,0 +1,11 @@
+/* make the gradient fill the whole viewport */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(1200px 600px at 70% -10%, #cdb7ff 0%, transparent 40%),
+              radial-gradient(900px 500px at -10% 20%, #f0b6ff 0%, transparent 45%),
+              linear-gradient(135deg, #6a11cb 0%, #b14cff 40%, #ff67c7 100%);
+}
